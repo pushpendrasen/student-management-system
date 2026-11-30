@@ -44,7 +44,7 @@ This is a simple Student Management System built using **Spring Boot**, **MySQL*
 | DELETE | /api/students/{id}            | Delete student         |
 
 ## Author
-Satya
+Pushpendrasen
 
 =======
 # student-management-system
