@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Management System (Spring Boot + MySQL)
 
 This is a simple Student Management System built using **Spring Boot**, **MySQL**, and **REST APIs**.
@@ -45,3 +46,7 @@ This is a simple Student Management System built using **Spring Boot**, **MySQL*
 ## Author
 Satya
 
+=======
+# student-management-system
+RESTful CRUD backend application for managing student records built with Java, Spring Boot, Spring Data JPA, and MySQL.
+>>>>>>> b9b909e4cfb7bab643f199819bda78b14b7c46c4
